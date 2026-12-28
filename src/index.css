@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('/fonts/space_grotesk.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/plus_jakarta_sans.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains_mono.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #040906;
+  --color-deep-forest: #08110B;
+  --color-card-dark: #0C1810;
+  --color-card-elevated: #102216;
+  --color-card-subtle: #0B140E;
+
+  --color-neon-green: #15F559;
+  --color-neon-green-bright: #00FF55;
+  --color-neon-green-dim: #0F8C38;
+  --color-neon-container: #0D2E18;
+  --color-on-neon: #031508;
+
+  --color-border-emerald: #1C3C26;
+  --color-border-emerald-bright: #19C951;
+  --color-border-subtle: #14281B;
+
+  --color-electric-cyan: #1AD6FF;
+  --color-cyan-container: #0B2732;
+  --color-signal-red: #FF4D5E;
+  --color-red-container: #2D1016;
+  --color-amber-gold: #FFB81C;
+  --color-amber-container: #2C2109;
+  --color-violet-accent: #A855F7;
+  --color-violet-container: #221333;
+  --color-blue-accent: #38BDF8;
+
+  --color-text-primary: #F0FDF4;
+  --color-text-secondary: #9BB8A5;
+  --color-text-muted: #6B8574;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #040906;
+  color: #F0FDF4;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.glow-card-highlight {
+  background: radial-gradient(ellipse 90% 60% at 50% 0%, rgba(21, 245, 89, 0.14), transparent 72%), #102216;
+}
+
+/* Custom Neon Emerald Range Slider */
+input[type='range'].bidnex-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #1C3C26;
+  outline: none;
+}
+
+input[type='range'].bidnex-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #15F559;
+  border: 2px solid #031508;
+  box-shadow: 0 0 10px rgba(21, 245, 89, 0.55);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+input[type='range'].bidnex-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type='range'].bidnex-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #15F559;
+  border: 2px solid #031508;
+  box-shadow: 0 0 10px rgba(21, 245, 89, 0.55);
+  cursor: pointer;
+}
+
+/* Subtle emerald scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040906;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C3C26;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #19C951;
+}
